@@ -2,10 +2,10 @@
 
 - **Prepared for:** Chief Financial Officer, Saher Distributors Limited ("Saher")
 - **Prepared by:** External technical accounting adviser
-- **Version:** 3.1, 14 December 2026. This version supersedes all earlier versions.
+- **Version:** 3.2, 15 December 2026. This version supersedes all earlier versions.
 - **Figures:** PKR million, taken from Saher's FY2026 statement of profit or loss and supplementary information. Tax effects are shown to one decimal place.
 - **Citations:** [R1 ¶69] means reference R1, paragraph 69. [R9 p.163] means reference R9, page 163.
-- **Word count:** about 2,860 words from the executive summary to section 9, including tables. Numerals, the appendix and the references are excluded.
+- **Word count:** about 2,980 words from the executive summary to section 9, including tables. Numerals, the appendix and the references are excluded.
 
 **Management-confirmed assumptions (14 December 2026)**
 
@@ -54,7 +54,7 @@ IFRS 18 replaces IAS 1 and carries many of its requirements forward [R6]. It add
 
 The objective is relevant information that faithfully represents assets, liabilities, equity, income and expenses [R1 ¶1].
 
-For Saher, this matters directly. Its investor story rests on EBITDA and its own definition of "operating profit", and IFRS 18 replaces that definition and audits its measures.
+For Saher, IFRS 18 replaces its own definition of "operating profit" and brings its EBITDA-based measures under audit.
 
 ### 1.2 Effective date and transition
 
@@ -266,13 +266,17 @@ Changes to an MPM require further disclosure [R1 ¶124–125]. The same rules ap
 | Reconciling item | EBITDA (C) | Tax effect | Adjusted profit after tax | Tax effect |
 |---|---:|---:|---:|---:|
 | Starting subtotal | PBFIT 1,770 | | Profit 1,060 | |
-| Add back: final tax levy | 150 | nil | – | |
-| Add back: depreciation | 280 | (83.4) | – | |
-| Add back: amortisation | 20 | (6.0) | – | |
-| Less: gain on disposal of vehicles | – | | (30) | 8.9 |
+| Add back: final tax levy (line: final taxes) | 150 | nil | – | |
+| Add back: depreciation (cost of sales 140; distribution 84; administrative 56) | 280 | (83.4) | – | |
+| Add back: amortisation (administrative 20) | 20 | (6.0) | – | |
+| Less: gain on disposal of vehicles (line: other operating income) | – | | (30) | 8.9 |
 | **MPM** | **2,220** | | **1,038.9** | |
 
-- **Most comparable subtotal (judgement).** Profit before financing and income taxes (PBFIT) is the most directly comparable subtotal for EBITDA because it already includes the investing items.
+- **Line-item detail.** Each reconciling item is shown by line item, as ¶B137(a) requires [R1 ¶B137(a)]. The depreciation split comes from M4.
+- **Purpose.** The note must explain why each measure is useful [R1 ¶123(a)]:
+  - EBITDA shows cash-like earning capacity on the same basis as the lender covenant.
+  - Adjusted profit after tax removes gains from disposals of fleet vehicles.
+- **Most comparable subtotal (judgement).** Profit before financing and income taxes (PBFIT) is the most directly comparable subtotal for EBITDA, because it already includes the investing items [R1 ¶123(c), ¶B136].
 - **Tax method.**
   - Depreciation, amortisation and the vehicle gain use the management-approved 29.8% rate (M3) [R1 ¶B141(b)]. A strict pro rata allocation of IAS 12 tax alone would use 300 ÷ 1,360 = 22.1%. That would give tax effects of 6.6 on the gain and 66.2 on D&A, and adjusted profit after tax of 1,036.6. The note must state which rate is used.
   - The levy add-back carries no income-tax effect, because final tax is not deductible [R1 ¶B141(c)]. This is a judgement. Using more than one method requires disclosure [R1 ¶B142].
@@ -300,7 +304,7 @@ Material items must be disaggregated [R1 ¶41–42] and labelled faithfully [R1 
 | Employee benefits | 575 | 345 | 230 | 1,150 |
 | Impairment losses | none reported | | | – |
 
-   WPPF is a profit-sharing employee benefit, but it sits in "other expenses", outside the three function lines. **Assumption:** the 1,150 excludes WPPF. If WPPF has to be included, the note should add WPPF as a separate column for the "other operating expenses" line [R1 ¶83(b)].
+   The employee benefits total must include every amount recognised under IAS 19 [R1 ¶83(a)(iii)]. WPPF is a statutory profit-sharing benefit to employees (judgement: IAS 19), so its share of the combined WPPF/WWF charge of 70 must be added to the 1,150. That share must be shown against the "other operating expenses" line [R1 ¶83(b)(i)]. The WPPF/WWF split has not been provided. The Workers' Welfare Fund is a levy, not an employee benefit.
 6. **Function lines** need descriptions [R1 ¶82(b)]. Fourth Schedule and Shariah disclosures should be tagged by category [R16; R17; R18].
 
 ---
@@ -323,7 +327,10 @@ These amendments are **mandatory**:
 | Dividends paid (300) | Financing | Financing | – |
 | **Net** | | | **+220** |
 
-Investing cash flow rises by 175, financing falls by 395, and total cash is unchanged. Because final tax now sits inside operating profit, the reconciliation no longer adds it back. **Judgement:** final tax paid remains an operating cash flow.
+Investing cash flow rises by 175, financing falls by 395, and total cash is unchanged. Three adjustments follow from operating profit being the starting point:
+- The vehicle gain (30) is removed, because the disposal proceeds are investing cash flows [R3 ¶20(c)].
+- IAS 12 tax paid stays in operating cash flows, even though the tax expense sits below operating profit [R3 ¶20(d), ¶35].
+- Final tax is already inside operating profit, so it needs no adjustment.
 
 ---
 
@@ -384,9 +391,9 @@ IFRS 18 does not change this result. The universal definition is built from comp
 **A1. Verified in primary sources**
 - **IFRS 18** [R1]:
   - main text: ¶1, 24, 41–43, 47, 52–54, 56, 59–61, 67–73, 75(a), 78–83, 117–125;
-  - application guidance: ¶B25–B26, B30–B41, B46–B47, B51, B54, B60, B65, B117, B119, B141–B142;
+  - application guidance: ¶B25–B26, B30–B41, B46–B47, B51, B54, B60, B65, B117, B119, B136–B137, B141–B142;
   - transition: ¶C1–C6.
-- **IAS 7** [R3]: ¶18(b), 20, 33A, 34A, 64.
+- **IAS 7** [R3]: ¶18(b), 20(c)–(d), 33A, 34A–34D, 35, 64.
 - **IAS 34** [R4]: ¶16A(m).
 - **IAS 33** [R5]: ¶73B–C.
 - **SECP** [R8]: S.R.O. text.
@@ -396,7 +403,10 @@ IFRS 18 does not change this result. The universal definition is built from comp
 - **Committee decision** [R12–R13].
 - **Fourth Schedule:** Part I ¶I and ¶V and Part III ¶31 were checked in SECP's own updated text of the Act [R16 pp.353, 354, 362].
 - **Links:** every reference link was opened on 14 December 2026.
-- **How verified:** paragraph text was confirmed through a retrieval tool that returns excerpts. A full read in Chrome was not possible, because the Claude in Chrome extension could not be reached from this session.
+- **How verified:**
+  - **IFRS 18:** every cited paragraph was checked against the full text of the 2026 issued edition. Saher saved it from ifrs.org to the project folder on 14 December 2026. The full read surfaced two corrections, the WPPF point and the B137(a) line-item detail.
+  - **IAS 7:** checked against the full text, also saved by Saher.
+  - **IAS 34 and IAS 33:** checked through a retrieval tool that returns excerpts.
 
 **A2. Open points**
 1. **S.R.O. pagination.** The S.R.O. has no page numbers. It is about 170 words, so it is cited as p.1. No Gazette part or signatory is stated.
@@ -418,7 +428,7 @@ IFRS 18 does not change this result. The universal definition is built from comp
 
 **A4. Assumptions and data gaps**
 - M1–M4.
-- WPPF is assumed to be excluded from the 1,150 employee benefits.
+- The WPPF/WWF split of the 70 (needed for the ¶83 employee benefits total).
 - T-bill maturities.
 - No subsidiaries.
 - Spelling of "Saher" versus "Sehar".
