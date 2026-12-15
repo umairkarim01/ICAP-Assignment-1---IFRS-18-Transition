@@ -4,12 +4,12 @@
 
 | | |
 |---|---|
-| **Version** | 2.0, 15 December 2026 (supersedes 1.0) |
+| **Version** | 2.1, 16 December 2026 (supersedes 2.0; responds to the independent review of version 2.0) |
 | **Owner / maintained by** | Chief Financial Officer (CFO) / Head of Financial Reporting (HFR) |
 | **Based on** | *From IAS 1 to IFRS 18: Implications for Saher Distributors Limited*, version 3.3 ("the Paper") |
 | **Applies to** | Finance and Accounts, Tax, Treasury, IT, Internal Audit, Company Secretary / Investor Relations (IR) |
 | **Amounts** | PKR million, FY2026 figures from Saher's statement of profit or loss and supplementary information |
-| **Word count** | About 3,630 words in sections 1–9, including tables. Numerals, appendices and references are excluded |
+| **Word count** | About 4,320 words in sections 1–9, including tables. Numerals, appendices and references are excluded |
 
 ---
 
@@ -28,7 +28,7 @@ This manual turns the Paper's conclusions into tasks for the team. Where the Pap
 
 References follow the Paper's numbering. For example, [R1 ¶69] means IFRS 18, paragraph 69.
 
-Internal controls are labelled **K1–K8** (Appendix C), so that they cannot be confused with the IFRS 18 transition paragraphs ¶C1–C6.
+Internal controls are labelled **K1–K10** (Appendix C), so that they cannot be confused with the IFRS 18 transition paragraphs ¶C1–C6.
 
 ### 1.2 Management inputs [I]
 
@@ -65,7 +65,7 @@ Internal controls are labelled **K1–K8** (Appendix C), so that they cannot be 
 | Tax Manager | Final tax / IAS 12 split, MPM tax effects | Tax inputs | – |
 | Treasurer | Covenant schedule, interest accrual reconciliation | – | Review its own covenant schedule (Financial Controller reviews) |
 | IT | Feasibility study and build of category coding. **No ERP capability is assumed until IT confirms it** | System change testing | Put a change into use without HFR sign-off |
-| Internal Audit | Testing of controls K1–K8 | Test reports | – |
+| Internal Audit | Testing of controls K1–K10 | Test reports | – |
 | Company Secretary / IR | Inventory of public communications; PSX, Fourth Schedule and statutory filings | Checks of investor material | – |
 | CFO | Programme ownership; [I] items | Restated statements, MPM note, s.232 signature | – |
 | Audit Committee / Board | Oversight | MPM policy; approval of financial statements [R16 s.232, p.135] | – |
@@ -76,7 +76,7 @@ Internal controls are labelled **K1–K8** (Appendix C), so that they cannot be 
 |---|---|---|---|---|---|
 | 1 | Steering group formed; terms of reference issued | CFO | Jan 2027 | [R] | Minutes |
 | 2 | Milestones agreed with the external auditor | HFR | Jan 2027 | [R] | Auditor letter |
-| 3 | T1 completed for all P&L accounts; entries since 1 July 2026 tagged retrospectively | Financial Reporting / HFR | Jan 2027 | [R] | Signed T1; tagging log |
+| 3 | Account-level T1 completed for all P&L accounts and the K10 check passed; entries since 1 July 2026 tagged retrospectively | Financial Reporting / HFR | Jan 2027 | [R] | Signed T1; completeness report; tagging log |
 | 4 | Policy papers on the items in section 3.3 | HFR / Tax Manager | Mar 2027 | [R] | Approved papers |
 | 5 | Lender confirms covenant definitions | Treasurer | Mar 2027 | [R] | Letter or agreement extract |
 | 6 | Inventory of investor communications, recording whether each is written or oral | Company Secretary / IR | Mar 2027 | [R] | Inventory |
@@ -84,7 +84,7 @@ Internal controls are labelled **K1–K8** (Appendix C), so that they cannot be 
 | 8 | Category coding built, subject to IT feasibility | IT / HFR | Apr 2027 | [R] | Change ticket; test evidence |
 | 9 | Parallel run for Q3 FY2027 (quarter to 31 Mar 2027) | Financial Reporting | Apr–May 2027 | [R] | T2–T5 |
 | 10 | Board approves MPM policy; training completed | CFO / HFR | Jun 2027 | [R] | Resolution; attendance log |
-| 11 | Controls K1–K8 tested | Internal Audit | Jul 2027 | [R] | Test report |
+| 11 | Controls K1–K10 tested | Internal Audit | Jul 2027 | [R] | Test report |
 | 12 | FY2027 quarters and full year restated | Financial Reporting | Aug 2027 | [R] | Final T2 and T4 sets |
 | 13 | IFRS 18 impact disclosure included in FY2027 accounts | CFO | Sep 2027 | [M] IAS 8 ¶30 [R20] | Note |
 | 14 | Q1 FY2028 interim (quarter to 30 Sep 2027) filed | HFR | 30 Oct 2027 | [M] s.237(1)(a) [R16 p.136] | T5, T6 |
@@ -119,7 +119,17 @@ Saher has no main business activity of investing in assets or financing customer
 
 ### 3.2 Line-by-line mapping (FY2026)
 
-The full register, with GL code, nature-tag and approval columns, is **Template T1** (Appendix B).
+The table below maps the components of each statement line. The full register, with GL code, nature-tag and approval columns, is **Template T1** (Appendix B).
+
+**Account-level mapping is still an outstanding activity [R].** Neither the Paper nor the source information contains Saher's chart of accounts, so T1 does not yet carry GL codes. No codes have been invented. The mapping becomes complete only after the following steps:
+
+1. **Extract the chart of accounts.** Financial Reporting extracts every P&L GL account, with its FY2026 and FY2027 year-to-date balances, from the ERP.
+2. **Map each account.** Each account is entered in T1 against its component, IAS 1 line, IFRS 18 category and IFRS 18 line. Any account holding more than one component is flagged for splitting (section 3.4).
+3. **Run the completeness check (control K10).** Three tests must all pass:
+   - the number of P&L accounts in the chart equals the number of accounts mapped and approved in T1;
+   - the total of mapped balances equals the trial balance, with nil difference;
+   - no account remains in a "pending" status.
+4. **Deadline.** The HFR completes this by January 2027 (milestone 3).
 
 | # | IAS 1 line | Component | Amount | Category | IFRS 18 line | Basis / reference |
 |---|---|---|---:|---|---|---|
@@ -153,7 +163,11 @@ The full register, with GL code, nature-tag and approval columns, is **Template 
 ### 3.4 Tagging procedure [R]
 
 1. **New accounts.** Every new P&L account is categorised before it is activated (control K1). Financial Reporting proposes the category in T1 and the HFR approves it.
-2. **Tags.** Use the category tags OPR, INV, FIN, TAX and DIS, plus an IFRS 18 line code. If IT confirms the ERP cannot hold an extra field, T1 acts as an offline mapping table, reconciled to the trial balance every month.
+2. **Tags.** Use the category tags OPR, INV, FIN, TAX and DIS, plus an IFRS 18 line code. If IT confirms that the ERP cannot hold an extra field, T1 acts as an offline mapping table and is reconciled to the trial balance every month.
+   - **Master register.** There is one master T1. The HFR owns it.
+   - **Storage.** It is kept in an access-controlled finance folder chosen by IT, with version history kept.
+   - **Access.** Edit rights are limited to Financial Reporting, and HFR approval is recorded for every change.
+   - **No working copies.** Working copies must not be used for reporting.
 3. **Mixed accounts.** "Other income", "finance costs" and "taxation" each mix more than one category.
    - IT opens a separate account for each component.
    - Historical balances are moved by a reclassification journal, which keeps the audit trail (Appendix D).
@@ -318,6 +332,12 @@ EBITDA and adjusted profit after tax (adjusted PAT) are MPMs if the investor bri
 
 Do not use the 29.8% rate. The Paper rejects it because it includes the levy.
 
+**Evidence before the adjustment is approved [R].** The Paper's reason for excluding disposal gains is that they recur in a fleet-based business. Before the CFO approves the adjustment each period, Financial Reporting must attach two things:
+- the vehicle disposal schedule for the period, showing the gain by vehicle; and
+- the disposal history for at least the comparative period.
+
+Together these show that the exclusion is applied consistently. The ¶123(a) explanation of why the measure is useful depends on this evidence.
+
 ### 5.6 MPM note: required content [M]
 
 | Content | Reference |
@@ -391,7 +411,38 @@ Company Secretary / IR prepares the briefing from the outline in Appendix E. The
 
 Investing cash flow rises by 175 and financing cash flow falls by 395. Total cash is unchanged.
 
-### 6.3 Adjustments to operating profit [M: R3 ¶20]
+### 6.3 Full operating cash flow reconciliation, old basis to new basis
+
+The +220 movement is not a complete restatement on its own. The full reconciliation below covers every adjustment, including the change of starting point.
+
+- **Rows marked W and T** (working-capital movements and taxes paid) are not in the source information. They must come from Saher's cash flow records. They are identical under both bases, so they do not affect the difference.
+- **Status of the +220.** The +220 is therefore **illustrative until it is agreed to the underlying records** (template T4).
+
+| Row | IAS 1 basis (today) | IFRS 18 / amended IAS 7 | Reference |
+|---|---:|---:|---|
+| Starting point | Profit before tax 1,510 | Operating profit 1,515 | [R3 ¶18(b)] |
+| Finance costs (outside operating profit under IFRS 18) | +410 | – | – |
+| Profit on deposits/T-bills and dividends (investing) | (180) | – | – |
+| Share of profit of associate (non-cash; investing) | (75) | – | – |
+| Final tax levy expense (inside operating profit under IFRS 18; paid amount deducted below) [R] | – | +150 | – |
+| Depreciation and amortisation | +300 | +300 | [R3 ¶20(b)] |
+| Gain on disposal of vehicles (proceeds are investing) | (30) | (30) | [R3 ¶20(c)] |
+| **Subtotal before working capital** | **1,935** | **1,935** | – |
+| Working-capital movements (including inventory write-downs) | W | W | [R3 ¶20(a)] |
+| Interest paid | (395) | – (financing) | [R3 ¶34A(a)] |
+| Interest received | 135 | – (investing) | [R3 ¶34A(b)] |
+| Dividends received | 40 | – (investing) | [R3 ¶34A(b)] |
+| Income tax and final tax paid | (T) | (T) | [R3 ¶20(d), ¶35] |
+| **Net operating cash flow** | **1,715 + W − T** | **1,935 + W − T** | – |
+| **Difference** | | **+220** | – |
+
+**Two checks prove the bridge:**
+1. Both bases reach the same subtotal before working capital (1,935).
+2. The only remaining difference is the three reclassified cash flows (+395 − 135 − 40 = +220).
+
+Showing the levy expense as an add-back and the levy paid with taxes paid is a recommended presentation [R]. An entity may instead adjust only for the movement in the levy payable.
+
+### 6.4 Adjustments to operating profit [M: R3 ¶20]
 
 | Adjustment | Saher example | Reference |
 |---|---|---|
@@ -402,7 +453,7 @@ Investing cash flow rises by 175 and financing cash flow falls by 395. Total cas
 | Final tax paid | Already in operating profit as a levy; the cash stays operating [J] | – |
 | Interest and dividends | No adjustment, because they sit outside operating profit | – |
 
-### 6.4 Accrual and T-bill checks [R]
+### 6.5 Accrual and T-bill checks [R]
 
 - **Accruals.** Treasury reconciles the interest differences to the accrual accounts every quarter (control K7). Expense is 410 against 395 paid, a difference of 15. Income is 140 against 135 received, a difference of 5.
 - **T-bills [M].** A T-bill is a cash equivalent only if it is readily convertible to cash and carries an insignificant risk of changes in value. This normally means a maturity of three months or less from acquisition [R3 ¶6–7]. Treasury keeps the maturity schedule.
@@ -435,6 +486,8 @@ Investing cash flow rises by 175 and financing cash flow falls by 395. Total cas
 
 Give the Q2 reconciliations to the auditor early, because the half-year figures are reviewed.
 
+**Comparative source check [R].** The "previously presented" column of each ¶C5 reconciliation must agree to Saher's **published** FY2027 interim report for the same period, not to a later ledger extract. Any difference, such as a post-publication adjustment, is recorded in T7 before the pack is approved.
+
 ### 7.3 Quarterly procedure [R]
 
 1. Close the quarter and tag all entries (controls K1 and K2).
@@ -443,7 +496,7 @@ Give the Q2 reconciliations to the auditor early, because the half-year figures 
 4. Calculate the MPMs for the quarter and the year to date (T3).
 5. Classify the cash flows (T4).
 6. Complete the quarterly pack checklist (T5).
-7. Obtain T6 sign-off and Board approval, then file within the s.237 deadline.
+7. Obtain T6 sign-off and Board approval, then file within the s.237 deadline. Before each filing, the Company Secretary confirms the statutory requirements are current (control K9).
 
 ---
 
@@ -461,19 +514,21 @@ The Basis column shows whether a task is mandatory [M] or recommended [R]. Contr
 | S1 | Systems | IT feasibility study for category coding | [R] | IT | Feb 2027 | IT memo | ☐ |
 | S2 | Systems | Mixed accounts split and reclassification journals posted | [R] | IT / Financial Reporting | Apr 2027 | Change ticket; journals | ☐ |
 | S3 | Systems | Cost-centre tags support the ¶83 split | [R] | IT | Apr 2027 | Test report | ☐ |
-| K | Controls | K1–K8 designed, documented and operating | [R] | HFR / Internal Audit | Jul 2027 | Appendix C; test report | ☐ |
-| R1 | Reporting | Interim headings and subtotals [¶C4] and MPM note [IAS 34 ¶16A(m)] | [M] | HFR | Q1 FY2028 | T5 | ☐ |
-| R2 | Reporting | ¶83 note and ¶82(b) descriptions | [M] | Financial Reporting | FY2028 | Draft note | ☐ |
-| R3 | Reporting | IAS 8 ¶30 disclosure in the FY2027 accounts | [M] | CFO | Sep 2027 | Note | ☐ |
-| R4 | Reporting | Investor transition briefing (Appendix E) | [R] | CFO / IR | With FY2027 results | Presentation | ☐ |
-| R5 | Reporting | Interim filings within s.237 deadlines | [M] | Company Secretary | Each quarter | Filing receipts | ☐ |
+| K | Controls | K1–K10 designed, documented and operating | [R] | HFR / Internal Audit | Jul 2027 | Appendix C; test report | ☐ |
+| S4 | Systems | Account-level T1 complete; K10 completeness check passed | [R] | HFR | Jan 2027 | Completeness report | ☐ |
+| X1 | Exceptions | T7 log in use; no open high exceptions at each approval | [R] | HFR / CFO | Each period | T7 | ☐ |
+| RP1 | Reporting | Interim headings and subtotals [¶C4] and MPM note [IAS 34 ¶16A(m)] | [M] | HFR | Q1 FY2028 | T5 | ☐ |
+| RP2 | Reporting | ¶83 note and ¶82(b) descriptions | [M] | Financial Reporting | FY2028 | Draft note | ☐ |
+| RP3 | Reporting | IAS 8 ¶30 disclosure in the FY2027 accounts | [M] | CFO | Sep 2027 | Note | ☐ |
+| RP4 | Reporting | Investor transition briefing (Appendix E) | [R] | CFO / IR | With FY2027 results | Presentation | ☐ |
+| RP5 | Reporting | Interim filings within s.237 deadlines | [M] | Company Secretary | Each quarter | Filing receipts | ☐ |
 | U1 | Audit | Milestones agreed with the auditor | [R] | HFR | Jan 2027 | Letter | ☐ |
 | U2 | Audit | Auditor agrees the [J] items | [R] | CFO | Jul 2027 | Clearance memo | ☐ |
 | U3 | Audit | Half-year limited-scope review planned | [M] s.237 | HFR | Jan 2028 | Engagement letter | ☐ |
 | P1 | Approvals | Board approves MPM policy | [R] | CFO / Board | Jun 2027 | Resolution | ☐ |
 | P2 | Approvals | Lender confirms covenant definitions | [R] | Treasurer | Mar 2027 | Letter | ☐ |
 | P3 | Approvals | Board decides on an ED/2026/2 comment letter | [R] | Board | 9 Apr 2027 | Minutes | ☐ |
-| P4 | Approvals | Board approval and s.232 signatures for each set of statements | [M] | CFO / Company Secretary | Each period | Minutes; signed statements | ☐ |
+| P4 | Approvals | Board approval and s.232 signatures for each set of statements; K9 validation done first | [M] | CFO / Company Secretary | Each period | Minutes; signed statements; validation memo | ☐ |
 | P5 | Approvals | T6 internal sign-off | [R] | CFO | Each period | Signed T6 | ☐ |
 
 **Training [R], to be completed by June 2027:**
@@ -501,6 +556,7 @@ The Basis column shows whether a task is mandatory [M] or recommended [R]. Contr
 | SECP position on early adoption | CFO | None until confirmed; do not adopt early |
 | Current Fourth Schedule, S.R.O. 1278(I)/2024 and the PSX Shariah list | Company Secretary | Shariah disclosure mapping (Appendix F) [R17; R18] |
 | Annual filing deadline | Company Secretary | Milestone 17 |
+| P&L chart of accounts (GL codes) | HFR | Account-level T1 and the K10 check |
 
 ---
 
@@ -519,7 +575,7 @@ The Basis column shows whether a task is mandatory [M] or recommended [R]. Contr
 | Final tax | Levy outside IAS 12 (M1); 150 |
 | ¶C3 / ¶C5 reconciliation | Line-item reconciliation from IAS 1 to IFRS 18: annual [R1 ¶C3] and interim [R1 ¶C5] |
 | Cash equivalent | Short-term, highly liquid investment, normally maturing within three months [R3 ¶6–7] |
-| K1–K8 | Saher's internal IFRS 18 controls (Appendix C) |
+| K1–K10 | Saher's internal IFRS 18 controls (Appendix C) |
 | WPPF / WWF | Workers' Profit Participation Fund / Workers' Welfare Fund |
 
 ---
@@ -555,9 +611,9 @@ The templates show FY2026 figures from the Paper where they are available. **Fil
 
 **Period** ______ | **Prepared by / date** ______ | **Reviewed by / date** ______
 
-| IAS 1 line | IAS 1 amount (a) | IFRS 18 line | IFRS 18 amount (b) | Category | Difference = (a) − sum of (b) for the line |
-|---|---:|---|---:|---|---:|
-| *(one row per IFRS 18 line receiving the IAS 1 amount, laid out as in Step 5 Part A)* | | | | | |
+| IAS 1 line | IAS 1 amount (a) | Source of (a) (published report / page) | IFRS 18 line | IFRS 18 amount (b) | Category | Journal / reclassification ref. | Supporting document | Difference = (a) − sum of (b) for the line |
+|---|---:|---|---|---:|---|---|---|---:|
+| *(one row per IFRS 18 line receiving the IAS 1 amount, laid out as in Step 5 Part A)* | | | | | | | | |
 
 **Checks:**
 - All differences = 0 ☐
@@ -572,16 +628,35 @@ The templates show FY2026 figures from the Paper where they are available. **Fil
 
 **A. Calculation**
 
-**Period** ______ | **Tax rate** = IAS 12 tax ÷ profit before income taxes = ____%
+**Period** ______
 
-| Item | Line item(s) | EBITDA | Tax effect | Adjusted PAT | Tax effect |
-|---|---|---:|---:|---:|---:|
-| Starting subtotal | PBFIT / profit | | | | |
-| Final tax levy | Final taxes (levy) | | nil | – | |
-| Depreciation | Cost of sales / distribution / administrative | | | – | |
-| Amortisation | Administrative | | | – | |
-| Gain on disposal of vehicles | Other operating income | – | | | |
-| **MPM** | | | | | |
+**Tax method codes** [R1 ¶B141–B142]:
+- **(a)** statutory rate;
+- **(b)** pro-rata allocation of current and deferred income tax (for FY2026: 300 ÷ 1,360 = 22.1%);
+- **(c)** another more appropriate method;
+- **nil:** no income-tax effect, supported by the tax computation.
+
+Each row needs its own method, its own supporting computation and the reviewer's initials.
+
+| Item | Line item(s) | EBITDA | Adjusted PAT | Tax method | Tax effect | Supporting computation ref. | Reviewer |
+|---|---|---:|---:|---|---:|---|---|
+| Starting subtotal | PBFIT / profit | | | – | – | | |
+| Final tax levy | Final taxes (levy) | | – | nil (FY2026 basis) | | | |
+| Depreciation | Cost of sales / distribution / administrative | | – | (b) (FY2026 basis) | | | |
+| Amortisation | Administrative | | – | (b) (FY2026 basis) | | | |
+| Gain on disposal of vehicles | Other operating income | – | | (b) (FY2026 basis) | | | |
+| **MPM** | | | | | | | |
+
+**Consistency and communication checks** [R1 ¶117, ¶B119, ¶124–125]:
+
+| Question | EBITDA | Adjusted PAT |
+|---|---|---|
+| Was the measure used in **written** public communications this period (release, presentation, report)? Attach the K5 inventory | Y / N | Y / N |
+| If not, record that it is not an MPM this period and why | | |
+| Is the definition unchanged from the prior period? | Y / N | Y / N |
+| Is the tax-effect method unchanged? | Y / N | Y / N |
+| If anything changed, are the ¶124 disclosures (what changed, why, and the effect) and restated comparatives included? | Y / N / n.a. | Y / N / n.a. |
+| Disposal-gain evidence attached (section 5.5) | – | ☐ |
 
 **B. Draft note wording** [M: ¶122–123]
 
@@ -620,6 +695,21 @@ K6 error check performed ☐
 | Dividends paid | | Financing | R3 ¶33A | Dividend register |
 | T-bills: cash equivalent or investing | | By maturity | R3 ¶7 | Maturity schedule |
 
+**Old-to-new operating cash flow reconciliation (complete each period; layout as in section 6.3):**
+
+| Row | IAS 1 basis | IFRS 18 basis | Source document |
+|---|---:|---:|---|
+| Starting point (profit before tax / operating profit) | | | Statements |
+| Finance costs; investing income; share of associate (IAS 1 basis only) | | – | P&L |
+| Final tax levy expense added back (IFRS 18 basis only) | – | | Tax computation |
+| Depreciation and amortisation; disposal gain | | | Fixed asset register |
+| Subtotal before working capital (must be equal under both bases) | | | – |
+| Working capital | | | Balance sheet movements |
+| Interest paid / received; dividends received (IAS 1 basis only) | | – | Bank statements |
+| Income tax and final tax paid | | | Tax payments |
+| **Net operating cash flow** | | | – |
+| **Difference** (must equal the reclassified interest and dividend cash flows) | | | – |
+
 **K7 accrual check:**
 
 | Item | Recognised | Cash | Difference | Agreed |
@@ -642,6 +732,8 @@ K6 error check performed ☐
 | 9 | Investor material checked against the MPM note | [R] K5 | ☐ | ☐ |
 | 10 | Q2 only: auditor's limited-scope review completed | [M] R16 s.237 | ☐ | ☐ |
 | 11 | Board approval, s.232 signatures, filing within the deadline | [M] R16 s.232, s.237 | ☐ | ☐ |
+| 12 | Company Secretary has confirmed the deadlines, review and signature rules against the latest Act and SECP requirements | [R] K9 | ☐ | ☐ |
+| 13 | "Previously presented" amounts agreed to the published FY2027 interim report | [R] section 7.2 | ☐ | ☐ |
 
 ### T6: Final sign-off sheet
 
@@ -656,7 +748,20 @@ K6 error check performed ☐
 | CFO | Statements, MPM note and investor material approved | | | |
 | Board / Audit Committee | Approved [R16 s.232] | | | |
 
-**Exceptions carried forward:** ______
+**Exceptions carried forward:** list each by its T7 reference. Packs with open high-significance exceptions cannot be approved.
+
+### T7: Exception and issue log
+
+| Ref. | Date raised | Template / control | Description | Significance (high / low) | Root cause | Corrective action | Owner | Target closure date | Closure evidence | Closed by (HFR for low; CFO for high) / date |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | | |
+
+**Significance rule [R].** An exception is **high** if any of the following applies:
+- it changes a subtotal, an MPM or covenant cover;
+- it affects a published or filed figure; or
+- it concerns a statutory requirement.
+
+All other exceptions are **low**. Open items are reviewed monthly by the HFR and quarterly by the Audit Committee.
 
 ---
 
@@ -674,6 +779,8 @@ The preparer and the reviewer must always be different people.
 | K6 | The covenant is computed from the wrong subtotal | Component build verified; subtotal-error check | Detective | Quarterly | Any difference | Treasurer → Financial Controller | Covenant schedule |
 | K7 | Interest accruals are misstated | Expense-to-cash reconciliation to the accrual accounts | Detective | Quarterly | Any unexplained difference | Treasurer → Financial Controller | Reconciliation |
 | K8 | A classification or judgement is changed without approval | Change procedure (section 1.4) and change log | Preventive | Each change | Any change | Requester → HFR / CFO | Change log |
+| K9 | A filing deadline, review or signature requirement is out of date (the Act version used is updated to 18 August 2022) | Company Secretary validates s.232 and s.237 requirements against the latest Act, SECP notifications and PSX rules before each approval | Preventive | Each filing | Any change | Company Secretary → CFO | Validation memo |
+| K10 | A P&L GL account is left unmapped or wrongly mapped | Completeness check: account count and balance total in T1 agree to the chart of accounts and trial balance | Detective | Monthly; and before each restatement | Nil difference | Financial Reporting → HFR | Completeness report |
 
 ---
 
@@ -690,6 +797,9 @@ At cut-over, move the balance of the mixed "Other income" account into the new c
 | Scrap sales (OPR) | | 100 |
 | **Total** | **310** | **310** |
 
+- **Two possible uses, depending on what IT confirms.** Record which applies in T7 at cut-over.
+  - **If the ERP can hold new accounts,** this is an actual **ledger posting** at cut-over. New transactions then post directly to the component accounts.
+  - **If it cannot,** the same split is a **reporting reclassification** made in the T1/T2 workbook each period. Nothing is posted to the ledger, and the workbook is the audit trail.
 - **Other mixed accounts.** Split "finance costs" (350 / 60) and "taxation" (150 / 300) the same way.
 - **Support and approval.** Each journal needs supporting schedules and HFR approval. The person who posts a journal cannot approve it.
 
@@ -709,7 +819,7 @@ At cut-over, move the balance of the mixed "Other income" account into the new c
 
 ## Appendix F: Mapping the Shariah disclosures to IFRS 18 categories [R]
 
-This mapping applies only if Saher is on PSX's notified list [R17]. The disclosure items come from a secondary summary of S.R.O. 1278(I)/2024 [R18]. Confirm them against the S.R.O. itself.
+This mapping applies only if Saher is on PSX's notified list [R17]. The disclosure items come from a secondary summary of S.R.O. 1278(I)/2024 [R18]. **Do not implement this mapping until the Company Secretary has obtained and checked the S.R.O. itself (control K9).**
 
 | Disclosure item | IFRS 18 category | Basis |
 |---|---|---|
